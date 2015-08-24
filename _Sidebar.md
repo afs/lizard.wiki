@@ -1,3 +1,3 @@
 * [Lizard](Home)
-* [[Configuration]]
+* [[Configuration|configuration]]
 * [[Deployment]]
